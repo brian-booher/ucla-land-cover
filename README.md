@@ -1,15 +1,15 @@
 # UCLA Land Cover Explorer
 
-An interactive map of what UCLA's campus is made of, built in Google Earth Engine with public data.
+An interactive map of what UCLA land cover composition, built in Google Earth Engine with public data.
 
 **[Open the app](https://sapient-flare-468003-d4.projects.earthengine.app/view/ucla-land-cover-explorer-brian-booher)**
 
-The map sorts campus into seven land cover types: roof, ground hardscape, tree canopy, grass, bare soil, synthetic turf and water. In the app you can:
+The map sorts campus into seven land cover types: roof, ground hardscape, tree canopy, grass, bare soil, synthetic turf and water. The app allows you to:
 
-- Click a building to see the land cover within 100 feet of it
-- Draw your own area and get its land cover
-- See which parts of campus have the most and least roof and pavement
-- Find paved areas more than 30 feet from any tree
+1. Click a building to see the land cover within 100 feet of it
+2. Draw your own area and get its land cover composition
+3. See grids of campus and their hardscape vs vegetation rates
+4. See areas with limited shade (areas more than 30 feet from any tree)
 
 ## Results
 
@@ -37,7 +37,7 @@ Ranges are 95% confidence intervals. Turf and water were outlined by hand and ch
 
 1. **Height.** USGS LiDAR points were turned into ground and surface elevation in ArcGIS Pro. Subtracting them gives the height of everything above ground.
 2. **Classification.** A set of rules sorts each 0.6 m pixel using greenness (NDVI), height, texture and building outlines.
-3. **Manual corrections.** Turf, water, missed roofs and natural ground were outlined by hand.
+3. **Manual corrections.** Turf, water, missed roofs and some natural ground were outlined by hand.
 4. **Accuracy check.** 300 random points were labeled from the 2022 photo without seeing the map's answer. Ten were too unclear to label.
 
 ## Files
@@ -54,10 +54,12 @@ The scripts run in the [Earth Engine Code Editor](https://code.earthengine.googl
 
 ## Limitations
 
-- The map shows May 2022, so newer construction is missing.
+- The NAIP imagery used is from 2022, and the background image from Google Earth is more recent, so newer construction or changes on campus    after 2022 could be missed.
 - Bare soil is unreliable, and it is often really grass or trees.
 - Errors are most common along building and tree edges.
 - Shade gaps only consider trees. Some are roads or sports courts where trees can't go.
+- This study uses NAIP as a relative index rather than being calibrated to a surface reflectance, so an accuracy assessment was used to verify land cover.
+
 
 ## Data
 
