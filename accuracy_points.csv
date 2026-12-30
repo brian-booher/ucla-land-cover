@@ -1,0 +1,291 @@
+point,longitude,latitude,mapped_class,mapped_name,reference_class,reference_name
+0,-118.4458073,34.07304,1,Grass,1,Grass
+1,-118.4517489,34.0744958,2,Tree canopy,2,Tree canopy
+2,-118.4404817,34.069169,2,Tree canopy,0,Ground hardscape
+3,-118.4480857,34.0701401,2,Tree canopy,2,Tree canopy
+4,-118.4507916,34.0747884,6,Water,6,Water
+5,-118.4515606,34.0741301,6,Water,6,Water
+6,-118.4548016,34.0746815,3,Bare soil / lawn gap,2,Tree canopy
+7,-118.4512941,34.0741332,0,Ground hardscape,0,Ground hardscape
+8,-118.4470935,34.0687667,4,Synthetic turf,4,Synthetic turf
+9,-118.4412103,34.0699613,2,Tree canopy,0,Ground hardscape
+10,-118.4457202,34.0690588,5,Roof,5,Roof
+11,-118.4458176,34.0686735,0,Ground hardscape,0,Ground hardscape
+12,-118.4462031,34.0683985,5,Roof,0,Ground hardscape
+13,-118.4450129,34.0687587,0,Ground hardscape,0,Ground hardscape
+14,-118.4431499,34.0658697,5,Roof,5,Roof
+15,-118.4409887,34.0672423,5,Roof,5,Roof
+16,-118.4415948,34.0727,0,Ground hardscape,0,Ground hardscape
+17,-118.438879,34.0705134,2,Tree canopy,2,Tree canopy
+18,-118.4390823,34.0698455,0,Ground hardscape,0,Ground hardscape
+19,-118.441363,34.0766741,1,Grass,2,Tree canopy
+20,-118.440193,34.0728571,0,Ground hardscape,0,Ground hardscape
+21,-118.4516267,34.0749517,3,Bare soil / lawn gap,2,Tree canopy
+22,-118.4458297,34.0640256,0,Ground hardscape,2,Tree canopy
+23,-118.4473301,34.0719724,4,Synthetic turf,4,Synthetic turf
+24,-118.4468541,34.0665403,5,Roof,5,Roof
+25,-118.4452115,34.0701145,0,Ground hardscape,5,Roof
+26,-118.4416748,34.0651458,2,Tree canopy,2,Tree canopy
+27,-118.4491817,34.0715069,0,Ground hardscape,0,Ground hardscape
+28,-118.4475289,34.071429,4,Synthetic turf,4,Synthetic turf
+29,-118.4438122,34.0715647,5,Roof,5,Roof
+30,-118.44975,34.0731884,0,Ground hardscape,2,Tree canopy
+31,-118.443664,34.0681956,5,Roof,5,Roof
+32,-118.4430736,34.0701883,3,Bare soil / lawn gap,2,Tree canopy
+33,-118.4426054,34.0744033,0,Ground hardscape,0,Ground hardscape
+34,-118.43909,34.0745311,5,Roof,5,Roof
+35,-118.4425094,34.064135,0,Ground hardscape,0,Ground hardscape
+36,-118.4437653,34.0699529,2,Tree canopy,2,Tree canopy
+37,-118.4460591,34.0652836,2,Tree canopy,2,Tree canopy
+38,-118.4455041,34.0720318,0,Ground hardscape,0,Ground hardscape
+39,-118.4395888,34.0771115,5,Roof,5,Roof
+40,-118.4553207,34.0757629,3,Bare soil / lawn gap,2,Tree canopy
+41,-118.4440838,34.0657343,0,Ground hardscape,0,Ground hardscape
+42,-118.4530884,34.0752591,3,Bare soil / lawn gap,1,Grass
+43,-118.4467674,34.0706156,5,Roof,5,Roof
+44,-118.4468665,34.0687964,4,Synthetic turf,4,Synthetic turf
+45,-118.4489111,34.0727979,2,Tree canopy,2,Tree canopy
+46,-118.4486632,34.0727467,0,Ground hardscape,0,Ground hardscape
+47,-118.4430373,34.0741818,5,Roof,5,Roof
+48,-118.4550459,34.0733801,3,Bare soil / lawn gap,2,Tree canopy
+49,-118.4401357,34.0713915,1,Grass,2,Tree canopy
+50,-118.4430101,34.0660607,1,Grass,1,Grass
+51,-118.4420892,34.0769361,3,Bare soil / lawn gap,1,Grass
+52,-118.4427097,34.0713504,2,Tree canopy,2,Tree canopy
+53,-118.4522049,34.0745445,6,Water,6,Water
+54,-118.4405191,34.0729182,1,Grass,1,Grass
+55,-118.4425844,34.0693283,2,Tree canopy,2,Tree canopy
+56,-118.4409893,34.0649752,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+57,-118.4451267,34.0658898,0,Ground hardscape,0,Ground hardscape
+58,-118.4526845,34.074831,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+59,-118.4441594,34.0751641,2,Tree canopy,2,Tree canopy
+60,-118.441204,34.0688197,5,Roof,5,Roof
+61,-118.4529706,34.074833,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+62,-118.4445803,34.0662587,5,Roof,5,Roof
+63,-118.444994,34.0726222,0,Ground hardscape,0,Ground hardscape
+64,-118.4534219,34.0723226,5,Roof,5,Roof
+65,-118.4542039,34.0705278,2,Tree canopy,2,Tree canopy
+66,-118.4455853,34.0726044,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+67,-118.4484565,34.0705362,0,Ground hardscape,0,Ground hardscape
+68,-118.4462718,34.0655571,0,Ground hardscape,0,Ground hardscape
+69,-118.4536954,34.0719676,0,Ground hardscape,3,Bare soil / lawn gap
+70,-118.454801,34.0723658,2,Tree canopy,2,Tree canopy
+71,-118.453923,34.0742536,1,Grass,2,Tree canopy
+72,-118.4485568,34.0722285,1,Grass,1,Grass
+73,-118.4382757,34.0736695,0,Ground hardscape,0,Ground hardscape
+74,-118.4412314,34.0754312,0,Ground hardscape,5,Roof
+75,-118.4515415,34.0741519,6,Water,6,Water
+76,-118.4416036,34.0701514,2,Tree canopy,2,Tree canopy
+77,-118.4467678,34.0664331,5,Roof,5,Roof
+78,-118.4427502,34.0645326,0,Ground hardscape,5,Roof
+79,-118.4414211,34.0647483,3,Bare soil / lawn gap,2,Tree canopy
+80,-118.4426692,34.0766317,2,Tree canopy,2,Tree canopy
+81,-118.4449245,34.0704479,1,Grass,2,Tree canopy
+82,-118.4520909,34.0728144,2,Tree canopy,2,Tree canopy
+83,-118.4450471,34.0723023,3,Bare soil / lawn gap,1,Grass
+84,-118.4426339,34.0691817,2,Tree canopy,2,Tree canopy
+85,-118.4455423,34.0673944,5,Roof,5,Roof
+86,-118.4410624,34.0654505,1,Grass,2,Tree canopy
+87,-118.4427233,34.0702357,5,Roof,5,Roof
+88,-118.4389164,34.0738784,3,Bare soil / lawn gap,2,Tree canopy
+89,-118.4413027,34.0654369,3,Bare soil / lawn gap,1,Grass
+90,-118.4412559,34.0657458,2,Tree canopy,2,Tree canopy
+91,-118.4469534,34.0719931,4,Synthetic turf,4,Synthetic turf
+92,-118.4533678,34.0767707,2,Tree canopy,2,Tree canopy
+93,-118.4408053,34.0679316,5,Roof,5,Roof
+94,-118.4431829,34.072032,1,Grass,1,Grass
+95,-118.4390129,34.0730495,2,Tree canopy,2,Tree canopy
+96,-118.4413978,34.0722045,3,Bare soil / lawn gap,1,Grass
+97,-118.4470632,34.0688915,4,Synthetic turf,4,Synthetic turf
+98,-118.4511561,34.0748112,0,Ground hardscape,0,Ground hardscape
+99,-118.4501276,34.0709277,1,Grass,1,Grass
+100,-118.4433831,34.0734851,5,Roof,5,Roof
+101,-118.4518913,34.0733146,1,Grass,2,Tree canopy
+102,-118.4435122,34.0718983,2,Tree canopy,2,Tree canopy
+103,-118.4471149,34.0639077,5,Roof,5,Roof
+104,-118.4462819,34.0672992,5,Roof,5,Roof
+105,-118.4409037,34.0664479,2,Tree canopy,2,Tree canopy
+106,-118.4408495,34.0736123,0,Ground hardscape,0,Ground hardscape
+107,-118.4419604,34.0731718,1,Grass,1,Grass
+108,-118.4421601,34.0753662,0,Ground hardscape,0,Ground hardscape
+109,-118.455023,34.0754634,5,Roof,5,Roof
+110,-118.4439166,34.0650761,5,Roof,5,Roof
+111,-118.4403894,34.065637,0,Ground hardscape,3,Bare soil / lawn gap
+112,-118.4528069,34.0747646,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+113,-118.4516937,34.0739283,2,Tree canopy,2,Tree canopy
+114,-118.4423692,34.0765757,0,Ground hardscape,0,Ground hardscape
+115,-118.4504309,34.0742246,0,Ground hardscape,3,Bare soil / lawn gap
+116,-118.451606,34.0756445,2,Tree canopy,2,Tree canopy
+117,-118.4420805,34.0645296,5,Roof,5,Roof
+118,-118.4402424,34.0669372,0,Ground hardscape,1,Grass
+119,-118.4511563,34.0736804,5,Roof,5,Roof
+120,-118.4548099,34.0725063,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+121,-118.4404616,34.0714417,2,Tree canopy,2,Tree canopy
+122,-118.4418234,34.0670053,0,Ground hardscape,0,Ground hardscape
+123,-118.4435968,34.0653829,2,Tree canopy,5,Roof
+124,-118.4432963,34.0649157,2,Tree canopy,2,Tree canopy
+125,-118.4466103,34.0682584,5,Roof,5,Roof
+126,-118.4449622,34.0646256,0,Ground hardscape,0,Ground hardscape
+127,-118.4474345,34.0712299,4,Synthetic turf,4,Synthetic turf
+128,-118.4395986,34.0715438,1,Grass,0,Ground hardscape
+129,-118.4419136,34.0727124,2,Tree canopy,2,Tree canopy
+130,-118.4518262,34.0736887,3,Bare soil / lawn gap,1,Grass
+131,-118.4452068,34.072901,3,Bare soil / lawn gap,1,Grass
+132,-118.4455636,34.0659658,0,Ground hardscape,0,Ground hardscape
+133,-118.4421237,34.0747498,2,Tree canopy,2,Tree canopy
+134,-118.443656,34.0719399,1,Grass,1,Grass
+135,-118.4450235,34.0686179,0,Ground hardscape,0,Ground hardscape
+136,-118.4407966,34.0743271,0,Ground hardscape,5,Roof
+137,-118.4402061,34.0709416,5,Roof,5,Roof
+138,-118.4425917,34.0712923,0,Ground hardscape,5,Roof
+139,-118.4544376,34.0727867,3,Bare soil / lawn gap,1,Grass
+140,-118.4453331,34.0680895,5,Roof,5,Roof
+141,-118.444643,34.0638232,1,Grass,1,Grass
+142,-118.4499446,34.0746848,2,Tree canopy,2,Tree canopy
+143,-118.4467322,34.0696962,4,Synthetic turf,4,Synthetic turf
+144,-118.4475273,34.0694217,5,Roof,5,Roof
+145,-118.4461983,34.0642918,5,Roof,5,Roof
+146,-118.4469459,34.0677296,0,Ground hardscape,0,Ground hardscape
+147,-118.4519615,34.0728538,3,Bare soil / lawn gap,0,Ground hardscape
+148,-118.4400578,34.069477,3,Bare soil / lawn gap,2,Tree canopy
+149,-118.4436858,34.0694831,5,Roof,5,Roof
+150,-118.441205,34.0708,5,Roof,5,Roof
+151,-118.4476975,34.0729312,0,Ground hardscape,0,Ground hardscape
+152,-118.4515158,34.0749314,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+153,-118.442356,34.0677457,2,Tree canopy,2,Tree canopy
+154,-118.4504803,34.0748354,6,Water,6,Water
+155,-118.4501284,34.0717338,5,Roof,5,Roof
+156,-118.4446732,34.073259,0,Ground hardscape,0,Ground hardscape
+157,-118.4539373,34.0743292,2,Tree canopy,2,Tree canopy
+158,-118.4413104,34.0766422,2,Tree canopy,2,Tree canopy
+159,-118.448459,34.0714451,0,Ground hardscape,0,Ground hardscape
+160,-118.4420747,34.0672566,5,Roof,5,Roof
+161,-118.4502757,34.0727493,0,Ground hardscape,0,Ground hardscape
+162,-118.4547503,34.0739625,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+163,-118.4398861,34.0674013,5,Roof,5,Roof
+164,-118.4400536,34.0757588,5,Roof,5,Roof
+165,-118.445268,34.0688531,0,Ground hardscape,0,Ground hardscape
+166,-118.440077,34.075607,5,Roof,5,Roof
+167,-118.4405587,34.0721819,0,Ground hardscape,0,Ground hardscape
+168,-118.4444522,34.0736457,5,Roof,5,Roof
+169,-118.4465836,34.0720462,4,Synthetic turf,4,Synthetic turf
+170,-118.4396501,34.0680534,5,Roof,5,Roof
+171,-118.4517956,34.0722769,1,Grass,0,Ground hardscape
+172,-118.4426334,34.0772002,2,Tree canopy,2,Tree canopy
+173,-118.4439969,34.0728719,5,Roof,5,Roof
+174,-118.4444225,34.0672994,5,Roof,5,Roof
+175,-118.4440505,34.075647,1,Grass,2,Tree canopy
+176,-118.4423881,34.0738539,5,Roof,5,Roof
+177,-118.4391393,34.0743736,5,Roof,5,Roof
+178,-118.4419932,34.0724248,0,Ground hardscape,0,Ground hardscape
+179,-118.4390653,34.0749967,2,Tree canopy,2,Tree canopy
+180,-118.4540495,34.0767086,1,Grass,2,Tree canopy
+181,-118.4469945,34.0713542,4,Synthetic turf,4,Synthetic turf
+182,-118.4389141,34.0718224,2,Tree canopy,1,Grass
+183,-118.4541278,34.0752035,0,Ground hardscape,0,Ground hardscape
+184,-118.4450639,34.0648733,1,Grass,1,Grass
+185,-118.4417581,34.0746675,2,Tree canopy,2,Tree canopy
+186,-118.4506012,34.0704838,5,Roof,5,Roof
+187,-118.4515207,34.0740764,6,Water,6,Water
+188,-118.4427337,34.0762143,3,Bare soil / lawn gap,1,Grass
+189,-118.4512294,34.0741502,2,Tree canopy,1,Grass
+190,-118.4467975,34.0662705,5,Roof,5,Roof
+191,-118.4473622,34.0727133,4,Synthetic turf,4,Synthetic turf
+192,-118.4532629,34.0713884,2,Tree canopy,2,Tree canopy
+193,-118.4408239,34.075555,0,Ground hardscape,0,Ground hardscape
+194,-118.4459038,34.0649446,0,Ground hardscape,0,Ground hardscape
+195,-118.4394564,34.0762041,0,Ground hardscape,5,Roof
+196,-118.4518901,34.0713397,2,Tree canopy,2,Tree canopy
+197,-118.4485345,34.0724452,1,Grass,1,Grass
+198,-118.4395938,34.0731779,0,Ground hardscape,0,Ground hardscape
+199,-118.4446214,34.0644619,5,Roof,5,Roof
+200,-118.4455341,34.0726483,3,Bare soil / lawn gap,1,Grass
+201,-118.4526515,34.0748043,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+202,-118.4443678,34.0744204,1,Grass,1,Grass
+203,-118.4473613,34.0734221,2,Tree canopy,2,Tree canopy
+204,-118.4472882,34.073331,1,Grass,2,Tree canopy
+205,-118.4465346,34.0641905,0,Ground hardscape,0,Ground hardscape
+206,-118.4398426,34.0732832,2,Tree canopy,2,Tree canopy
+207,-118.4529839,34.0763749,1,Grass,3,Bare soil / lawn gap
+208,-118.4403563,34.0686781,0,Ground hardscape,0,Ground hardscape
+209,-118.4396479,34.0725334,0,Ground hardscape,0,Ground hardscape
+210,-118.4437971,34.0745083,2,Tree canopy,2,Tree canopy
+211,-118.4508443,34.0729211,2,Tree canopy,5,Roof
+212,-118.4396284,34.0717653,1,Grass,2,Tree canopy
+213,-118.4440131,34.0722928,1,Grass,1,Grass
+214,-118.44601,34.0734867,0,Ground hardscape,2,Tree canopy
+215,-118.4465288,34.069585,4,Synthetic turf,4,Synthetic turf
+216,-118.4454326,34.0655291,0,Ground hardscape,5,Roof
+217,-118.4455361,34.0727673,1,Grass,1,Grass
+218,-118.4442047,34.0690279,5,Roof,5,Roof
+219,-118.4521931,34.0711846,0,Ground hardscape,0,Ground hardscape
+220,-118.4451002,34.0693042,0,Ground hardscape,0,Ground hardscape
+221,-118.4437549,34.0754719,2,Tree canopy,2,Tree canopy
+222,-118.4460557,34.0669988,0,Ground hardscape,0,Ground hardscape
+223,-118.4552106,34.0750283,2,Tree canopy,2,Tree canopy
+224,-118.4529831,34.0767104,2,Tree canopy,2,Tree canopy
+225,-118.4401017,34.0716894,1,Grass,2,Tree canopy
+226,-118.4420708,34.0754646,2,Tree canopy,2,Tree canopy
+227,-118.4454135,34.0724387,1,Grass,1,Grass
+228,-118.4443318,34.0730682,6,Water,6,Water
+229,-118.4549623,34.0741926,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+230,-118.4435922,34.0643495,5,Roof,5,Roof
+231,-118.4456638,34.0730147,3,Bare soil / lawn gap,1,Grass
+232,-118.4405743,34.0773272,2,Tree canopy,2,Tree canopy
+233,-118.4414302,34.0660576,2,Tree canopy,2,Tree canopy
+234,-118.4398115,34.069139,5,Roof,5,Roof
+235,-118.4391185,34.0746822,5,Roof,5,Roof
+236,-118.4510742,34.0753478,5,Roof,5,Roof
+237,-118.4460306,34.0689632,5,Roof,5,Roof
+238,-118.4377404,34.0716197,2,Tree canopy,2,Tree canopy
+239,-118.4484714,34.0721754,1,Grass,1,Grass
+240,-118.4468948,34.0716096,4,Synthetic turf,4,Synthetic turf
+241,-118.4549967,34.0739217,3,Bare soil / lawn gap,1,Grass
+242,-118.4426345,34.0699824,1,Grass,1,Grass
+243,-118.444324,34.066094,0,Ground hardscape,5,Roof
+244,-118.4410339,34.0725983,0,Ground hardscape,5,Roof
+245,-118.451543,34.0742385,6,Water,6,Water
+246,-118.44473,34.0723926,1,Grass,1,Grass
+247,-118.4497882,34.0731392,5,Roof,5,Roof
+248,-118.454057,34.0725856,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+249,-118.442338,34.0651488,5,Roof,5,Roof
+250,-118.4506706,34.0749359,6,Water,6,Water
+251,-118.4540769,34.0718441,0,Ground hardscape,0,Ground hardscape
+252,-118.4453781,34.0722714,1,Grass,1,Grass
+253,-118.4535138,34.0761847,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+254,-118.4431672,34.0649713,1,Grass,1,Grass
+255,-118.4469956,34.073329,0,Ground hardscape,0,Ground hardscape
+256,-118.44566,34.066668,5,Roof,5,Roof
+257,-118.445599,34.0672856,0,Ground hardscape,5,Roof
+258,-118.4507764,34.073133,2,Tree canopy,2,Tree canopy
+259,-118.4458197,34.0695608,5,Roof,5,Roof
+260,-118.4444366,34.0639176,0,Ground hardscape,0,Ground hardscape
+261,-118.4545835,34.0737156,3,Bare soil / lawn gap,1,Grass
+262,-118.4539268,34.0767587,2,Tree canopy,2,Tree canopy
+263,-118.4429316,34.0652609,3,Bare soil / lawn gap,1,Grass
+264,-118.4447288,34.0719381,2,Tree canopy,2,Tree canopy
+265,-118.4448854,34.0681434,0,Ground hardscape,0,Ground hardscape
+266,-118.4430376,34.0753505,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+267,-118.4527424,34.0744191,2,Tree canopy,2,Tree canopy
+268,-118.4390752,34.0717339,1,Grass,1,Grass
+269,-118.4515285,34.0707217,2,Tree canopy,2,Tree canopy
+270,-118.451725,34.0704273,0,Ground hardscape,0,Ground hardscape
+271,-118.4498298,34.0721486,5,Roof,5,Roof
+272,-118.4492193,34.0729511,3,Bare soil / lawn gap,2,Tree canopy
+273,-118.4436924,34.0671889,0,Ground hardscape,0,Ground hardscape
+274,-118.4443246,34.0642165,0,Ground hardscape,0,Ground hardscape
+275,-118.4470222,34.0672472,5,Roof,5,Roof
+276,-118.4479607,34.0681451,5,Roof,5,Roof
+277,-118.4434736,34.0673214,5,Roof,5,Roof
+278,-118.4418758,34.0720203,1,Grass,1,Grass
+279,-118.4521269,34.0745454,6,Water,6,Water
+280,-118.447207,34.0677915,5,Roof,5,Roof
+281,-118.4398883,34.0702202,3,Bare soil / lawn gap,1,Grass
+282,-118.4438769,34.0738473,0,Ground hardscape,0,Ground hardscape
+283,-118.445471,34.0731468,3,Bare soil / lawn gap,3,Bare soil / lawn gap
+284,-118.4469124,34.0726429,4,Synthetic turf,4,Synthetic turf
+285,-118.4405057,34.0725071,2,Tree canopy,2,Tree canopy
+286,-118.4504415,34.0710322,5,Roof,5,Roof
+287,-118.4402989,34.0710487,5,Roof,5,Roof
+288,-118.4430817,34.0729639,5,Roof,5,Roof
+289,-118.4396357,34.0764238,5,Roof,5,Roof
